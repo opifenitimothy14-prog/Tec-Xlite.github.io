@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Articles - Educate Club</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #2e86de, #38ada9);
+      color: #fff;
+    }
+
+    header {
+      background: rgba(0,0,0,0.7);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    nav h1 { color: #ffda79; }
+    nav ul { list-style: none; display: flex; gap: 15px; }
+    nav ul li a { color: white; text-decoration: none; padding: 5px 10px; border-radius: 5px; transition: 0.3s; }
+    nav ul li a.active, nav ul li a:hover {
+      background: linear-gradient(90deg, #ffda79, #ff7f50);
+      color: black;
+    }
+
+    .article-section { padding: 50px 20px; max-width: 1000px; margin: auto; }
+    .article-section h2 { text-align: center; font-size: 2.5rem; margin-bottom: 40px; color: #ffe066; text-shadow: 2px 2px 4px rgba(0,0,0,0.4); }
+
+    article.card {
+      background: linear-gradient(135deg, rgba(0,0,0,0.4), rgba(0,0,0,0.6));
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 35px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    article.card:hover { transform: translateY(-8px); box-shadow: 0 12px 25px rgba(0,0,0,0.5); }
+    article.card h3 { color: #ffda79; margin-bottom: 15px; text-shadow: 1px 1px 3px rgba(0,0,0,0.5); }
+    article.card ol, article.card ul { margin-left: 20px; line-height: 1.8; }
+    article.card p { margin-top: 15px; }
+
+    footer { text-align: center; padding: 15px; background: rgba(0,0,0,0.7); margin-top: 30px; color: #ffda79; }
+    .btn { display: inline-block; margin-top: 15px; background: linear-gradient(90deg, #ffda79, #ff7f50); color: black; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+    .btn:hover { background: linear-gradient(90deg, #ff7f50, #ffda79); color: black; transform: translateY(-3px); }
+
+    @media (max-width: 700px) {
+      nav ul { flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Educate Club</h1>
+      <ul>
+        <li><a href="index.html">Back to Home</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="article-section">
+    <h2>Articles</h2>
+
+    <!-- Liquid Soap Article -->
+    <article class="card">
+      <h3>Liquid Soap</h3>
+      <p><strong>Definition:</strong> Liquid soap is a cleaning product in liquid form used for handwashing, body cleansing, or household cleaning. It is made from natural or chemical ingredients that remove dirt, oil, and germs.</p>
+      <p><strong>Materials Required:</strong></p>
+      <ul>
+        <li>Caustic soda (sodium hydroxide)</li>
+        <li>Sulphonic acid</li>
+        <li>Texapon (surfactant)</li>
+        <li>Perfume / fragrance</li>
+        <li>Coloring agents</li>
+        <li>Water</li>
+      </ul>
+      <p><strong>Steps of Manufacture:</strong></p>
+      <ol>
+        <li>Dissolve caustic soda in water and leave overnight.</li>
+        <li>Mix texapon with sulphonic acid until smooth.</li>
+        <li>Add dissolved caustic soda to the mixture while stirring.</li>
+        <li>Add perfume and coloring for fragrance and appearance.</li>
+        <li>Leave to settle for 24 hours before use.</li>
+      </ol>
+      <p><strong>Importance / Positive Impact:</strong></p>
+      <ul>
+        <li>Promotes hygiene and reduces the spread of diseases.</li>
+        <li>Affordable and accessible cleaning product for homes and schools.</li>
+        <li>Provides income-generating opportunities for communities and students.</li>
+      </ul>
+    </article>
+
+    <!-- Organic Manure Article -->
+    <article class="card">
+      <h3>Organic Manure</h3>
+      <p><strong>Definition:</strong> Organic manure is a natural fertilizer made from decomposed plant and animal matter. It enriches the soil with nutrients, improving plant growth and crop yield.</p>
+      <p><strong>Materials Required:</strong></p>
+      <ul>
+        <li>Food waste (vegetable peels, leftover food)</li>
+        <li>Animal dung</li>
+        <li>Dry leaves or straw</li>
+        <li>Soil</li>
+        <li>Water</li>
+      </ul>
+      <p><strong>Steps of Manufacture:</strong></p>
+      <ol>
+        <li>Collect biodegradable waste such as food scraps, animal dung, and dry leaves.</li>
+        <li>Create a compost pit or container in a shaded area.</li>
+        <li>Layer the waste materials with soil to aid decomposition.</li>
+        <li>Keep the compost moist by sprinkling water occasionally.</li>
+        <li>Turn the compost every 1–2 weeks to ensure air circulation.</li>
+        <li>After 6–8 weeks, the waste turns into dark, nutrient-rich organic manure.</li>
+      </ol>
+      <p><strong>Importance / Positive Impact:</strong></p>
+      <ul>
+        <li>Improves soil fertility and increases crop yield.</li>
+        <li>Reduces dependence on chemical fertilizers.</li>
+        <li>Recycles waste, keeping the environment clean.</li>
+        <li>Encourages sustainable agriculture and environmental responsibility.</li>
+      </ul>
+      <!-- Mosquito Repellant Article -->
+<article class="card">
+  <h3>Mosquito Repellant</h3>
+  <p><strong>Definition:</strong>  
+    Mosquito repellant is a substance used to repel mosquitoes, preventing bites and reducing the risk of mosquito-borne diseases like malaria and dengue. It can be natural (plant-based) or chemical-based.
+  </p>
+
+  <p><strong>Materials Required:</strong></p>
+  <ul>
+    <li>Citronella oil or eucalyptus oil</li>
+    <li>Coconut oil or carrier oil</li>
+    <li>Beeswax (for lotion/solid repellant)</li>
+    <li>Water (for spray form)</li>
+    <li>Spray bottle or container</li>
+  </ul>
+
+  <p><strong>Steps of Manufacture:</strong></p>
+  <ol>
+    <li>If making lotion/solid form: melt beeswax and mix with coconut oil over low heat.</li>
+    <li>Add citronella or eucalyptus oil to the mixture and stir well.</li>
+    <li>Pour into containers and allow to solidify (if lotion/cream).</li>
+    <li>If making spray: mix carrier oil with essential oil in water or alcohol base.</li>
+    <li>Pour into a spray bottle and shake well before use.</li>
+  </ol>
+
+  <p><strong>Importance / Positive Impact:</strong></p>
+  <ul>
+    <li>Reduces the risk of mosquito-borne diseases like malaria, dengue, and chikungunya.</li>
+    <li>Promotes a healthy environment by protecting communities.</li>
+    <li>Can be made from natural ingredients, reducing chemical exposure.</li>
+    <li>Provides an opportunity for small-scale production and income generation.</li>
+  </ul>
+</article>
+
+    </article>
+
+  </section>
+
+  <footer>
+    <p>© 2025 Educate Club | Designed with ❤️ for students</p>
+  </footer>
+</body>
+</html>

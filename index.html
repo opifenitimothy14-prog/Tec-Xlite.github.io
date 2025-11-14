@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Educate Club</title>
+  <style>
+    /* Reset and base styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #3b82f6, #9333ea);
+      color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+      font-size: 25px;
+    }
+
+    header {
+      background: rgba(0,0,0,0.3);
+      padding: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    nav h1 {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #ffda79;
+    }
+
+    /* Hero section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin-bottom: 25px;
+      font-size: 1.1rem;
+    }
+
+    .hero button {
+      padding: 12px 25px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 25px;
+      background: #ffda79;
+      color: #333;
+      cursor: pointer;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .hero button:hover {
+      background: #facc15;
+      transform: scale(1.05);
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+
+    .about, .mission {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      align-items: center;
+    }
+
+    .about img, .mission img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    }
+
+    /* Features */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      text-align: center;
+    }
+
+    .feature-card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px 20px;
+      border-radius: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .feature-card h3 {
+      margin-bottom: 15px;
+      color: #ffda79;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Testimonials */
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .testimonial {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 15px;
+      font-style: italic;
+    }
+
+    .testimonial h4 {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #ffda79;
+    }
+
+    /* Contact */
+    .contact form {
+      display: grid;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .contact input, .contact textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .contact button {
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      background: #ffda79;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .contact button:hover {
+      background: #facc15;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.4);
+      margin-top: 40px;
+    }
+    /* Importance Section */
+#importance {
+  margin-top: 40px;
+}
+
+.importance {
+  display: grid;
+  gap: 25px;
+}
+
+.importance-item {
+  display: flex;
+  gap: 20px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+  padding: 20px;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.importance-item:hover {
+  transform: translateY(-8px);
+}
+
+.importance-item img {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.importance-item h3 {
+  color: #ffda79;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 700px) {
+  .importance-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .importance-item img {
+    width: 100%;
+    height: 200px;
+  }
+}
+
+    .socials {
+      margin: 10px 0;
+    }
+
+    .socials a {
+      margin: 0 10px;
+      color: #ffda79;
+      font-size: 1.3rem;
+      text-decoration: none;
+    }
+
+    .socials a:hover {
+      color: #fff;
+    }
+
+    /* Responsive text */
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 2rem;
+      }
+      nav ul {
+        display: none;
+      }
+    }
+    #like {
+    border-radius: 30px;
+    border: 10px solid blue;
+    box-shadow: 2px 3px 10px yellow, 3px -2px 16px red;
+    }
+    #mission {
+      font-size: 25px;
+    }
+    #kk {
+      font-size: 25px
+    }
+    #kh {
+      width: 80px;
+      height: 70px;
+    }
+    #op {
+      width: 500px;
+      height: 450px;
+    }
+    #t1 {
+      border: 2px solid yellow;
+      width: 100px;
+      height: 50px;
+      background-color: blue;
+      color: white;
+      border-radius: 5px;
+    }
+    #t1:hover {
+      color: red;
+      background-color: green;
+    }
+    .ii {
+      color: white;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1><img src="download-removebg-preview.png" alt="" id="kh">Ushindi Educate Club</h1>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#features">Activities</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Join Us</a></li>
+        <li><a href="articles.html">Article</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to Ushindi Educate Club 2025.</h2>
+    <p id="kk">We inspire students to learn, grow, and become leaders through teamwork, knowledge sharing, and creative projects.  
+    Join us today and be part of the change!</p>
+    <button onclick="scrollToSection('contact')">Join Now</button>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="about">
+      <img src="download-removebg-preview.png" alt="Students" id="op">
+      <p>
+        Educate Club is a student-driven initiative that empowers young minds with skills in leadership, communication, 
+        business, and community service. We organize workshops, mentorship programs, and fun projects to make learning exciting and practical.
+      </p>
+    </div>
+    <p>You can view our club contitution by a click.&nbsp;&nbsp;<button id="t1"><a href="CLUB CONSTITUTION.pdf" class="ii">VEIW</a></button></p>
+  </section>
+
+  <section id="mission">
+    <h2>Our Mission & Vision</h2>
+    <div class="mission">
+      <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=60" alt="Mission">
+      <p>
+        <strong>Mission:</strong> To equip scholars with skills for community development
+        <br><br>
+        <strong>Vision:</strong> To nurture a generation of innovative leaders who will positively impact their communities 
+        and contribute to a brighter future. 
+      </p>
+    </div>
+  </section>
+
+  <section id="impact">
+    <div class="importance-item">
+      <img src="https://images.unsplash.com/photo-1518600506278-4e8ef466b810?auto=format&fit=crop&w=500&q=60" alt="Leadership Skills">
+      <div>
+        <h3>Leadership Skills</h3>
+        <p>Through workshops and projects, members develop leadership, teamwork, and communication skills that prepare them for future opportunities.</p>
+      </div>
+    </div>
+
+    
+      <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=500&q=60" alt="Collaboration">
+      <div>
+        <h3>Collaboration & Networking</h3>
+        <p>The club connects students from different backgrounds, encouraging peer-to-peer learning, sharing of ideas, and lifelong friendships.</p>
+      </div>
+    </div>
+
+    <div class="importance-item">
+      <img src="https://images.unsplash.com/photo-1581090700227-4c4e4af8b45d?auto=format&fit=crop&w=500&q=60" alt="Innovation">
+      <div>
+        <h3>Innovation & Problem-Solving</h3>
+        <p>Members are inspired to think creatively and design solutions for real-life problems affecting their communities and the African continent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="stories">
+  <h2>Success Stories Across Africa</h2>
+  <div class="stories">
+    <div class="story-card">
+      <img src="educate environment.jpg" alt="" id="like">
+      <br><h3>Ushindi environment</h3>
+      <p>Our members launched literacy campaigns in rural areas, donating books and setting up small community libraries to promote reading among children.</p>
+    </div>
+
+    <div class="story-card">
+    
+    </div>
+
+    <div class="story-card">
+      <img src="https://images.unsplash.com/photo-1560264418-c4445382edbc?auto=format&fit=crop&w=600&q=60" alt="Nigeria Story">
+      <h3>Nigeria</h3>
+      <p>Young entrepreneurs pitched innovative business ideas through Educate Club competitions, with some projects evolving into real startups.</p>
+    </div>
+
+    <div class="story-card">
+      <img src="https://images.unsplash.com/photo-1533227268428-f9ed0900fb3b?auto=format&fit=crop&w=600&q=60" alt="South Africa Story">
+      <h3>South Africa</h3>
+      <p>Leadership bootcamps empowered students to grow their teamwork, public speaking, and problem-solving skills, influencing career choices.</p>
+    </div>
+
+    <div class="story-card">
+      <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=600&q=60" alt="Ghana Story">
+      <h3>Ghana</h3>
+      <p>Volunteers partnered with local schools to organize health and hygiene awareness programs, positively impacting hundreds of learners.</p>
+    </div>
+</section>
+
+
+  <section id="features">
+    <h2>What We Offer</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h3>Workshops</h3>
+        <p>Engaging workshops on business, leadership, and problem-solving.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Networking</h3>
+        <p>Connect with like-minded students and professionals for growth.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Competitions</h3>
+        <p>Fun competitions that challenge creativity and teamwork.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Community Service</h3>
+        <p>Giving back to society through impactful community projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Our Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=60" alt="Event 1">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=60" alt="Event 2">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=60" alt="Event 3">
+      <img src="https://images.unsplash.com/photo-1515168833906-d2a3b82b302a?auto=format&fit=crop&w=900&q=60" alt="Event 4">
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <h2>What Students Say</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        "Being part of Educate Club has boosted my confidence and improved my leadership skills."  
+        <h4>- Sarah, Member</h4>
+      </div>
+      <div class="testimonial">
+        "I love the workshops. They are fun and help me think outside the box!"  
+        <h4>- James, Student</h4>
+      </div>
+      <div class="testimonial">
+        "The community projects taught me the value of giving back."  
+        <h4>- Anita, Volunteer</h4>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Join Educate Club</h2>
+    <form onsubmit="sendForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="4" placeholder="Why do you want to join?" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Educate Club | Designed with ❤️ for students</p>
+    <div class="socials">
+      <a href="#">🌐</a>
+      <a href="#">📘</a>
+      <a href="#">🐦</a>
+      <a href="#">📸</a>
+    </div>
+    <p>Email: educateclub@example.com | Phone: +256 700 000 000</p>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Simple form handler
+    function sendForm(e) {
+      e.preventDefault();
+      alert("Thank you for joining Educate Club! We'll contact you soon.");
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
